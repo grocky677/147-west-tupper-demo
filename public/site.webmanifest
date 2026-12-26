@@ -1,0 +1,9 @@
+{
+  "name": "147 West Tupper",
+  "short_name": "147 W Tupper",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1eee7",
+  "theme_color": "#1e211d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
